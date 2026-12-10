@@ -11,9 +11,10 @@
               loading="lazy"
           />
       {% else %}
-          {% assign page_url_without_index = page.url | remove: 'index' | remove: '.html' %}
+          {% assign folder_path = page.path | split: "/" | slice: 0, 2 | join: "/" %}
+          {% assign gallery_image_path = "/" | append: folder_path | append: "/" | append: image_name %}
           <img 
-              src="{{ page_url_without_index }}{{ image_name }}" 
+              src="{{ gallery_image_path }}"
               alt="{{image_name}}"
               loading="lazy"
               onerror="this.onerror=null;this.src=this.src.replace('.webp','.png').replace('.png','.webp');"
