@@ -717,6 +717,7 @@ footer p {
 .post-view .content {
     padding: 0 50px;
     border-radius: 10px;
+    color: var(--text-color);
 }
  
 .post-view .content .image-gallery {
