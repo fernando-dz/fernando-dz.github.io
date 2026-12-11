@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  Mitheren.  
+title:  Mitheren  
 description:  A browser instrument that turns the area in view into a keyboard using a webcam. Mitheren watches regions of the camera image, and when a hand or stick moves inside one, it plays that region's note on a built-in synth. Lay out a scale grid or a full piano keyboard (up to 88 keys), line it up with keys drawn or taped on a table, and play.  
 skills:  
   - TypeScript
